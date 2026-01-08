@@ -1,0 +1,88 @@
+body{
+    background-color: white;
+    color: red;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+    font-size: 14pt;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "header"
+    "nav"
+    "section"
+    "footer";
+}
+header{
+    grid-area: header;
+    margin: 0 auto;
+}
+nav{
+    grid-area: nav;
+    margin: 0 auto;
+    background-color: gainsboro;
+    width: 80%;
+    max-width: 800px;
+}
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: 6fr 4fr;
+    grid-template-areas: 
+    "article aside";
+    height: 500px;
+}
+article{
+    grid-area: article;
+    background-color: white;
+}
+aside{
+    grid-area: aside;
+    background-color: burlywood;
+}
+footer{
+    grid-area: footer;
+    text-align: center;
+}
+h1{
+    font-size: 33pt;
+}
+#kep1{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+table{
+    margin: 0 auto;
+    text-align: center;
+    justify-content: center ;
+    width: 80%;
+    max-width: 800px;
+    margin-top: 100px;
+}
+li{
+    display: inline;
+    padding: 20px;
+    
+}
+#kep2{
+    height: 200px;
+    margin: 0 auto;
+    display: flex;
+    margin-top: 100px;
+}
+#pka{
+    max-width: 500px;
+}
+#link{
+    margin: 0 auto;
+}
+div{
+    margin: 0 auto;
+    grid-area: section;
+    max-width: 800px;
+    width: 80%;
+    justify-content: center;
+}
